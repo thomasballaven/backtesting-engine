@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+backtest_report.png
+backtest_summary.csv
+.pytest_cache/
